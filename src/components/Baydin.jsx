@@ -6,6 +6,7 @@ import baydinData from '@/data/MinTheinKha.LatHtaukBayDin.json';
 import QuestionList from './QuestionList';
 import NumberGrid from './NumberGrid';
 import ResultDisplay from './ResultDisplay';
+import HiMomEasterEgg from './HiMomEasterEgg';
 
 export default function Baydin() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -72,6 +73,7 @@ export default function Baydin() {
           >
             လက်ထောက်ဗေဒင်
           </h1>
+          <h3 className='text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-amber-700 dark:from-amber-400 dark:to-orange-500 mb-4 cursor-pointer hover:scale-105 transition-transform duration-300 drop-shadow-sm'>Hi MOM</h3>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 font-medium">
             {!selectedQuestion
               ? "သိလိုသော မေးခွန်းကို ရွေးချယ်ပါ"
@@ -116,6 +118,9 @@ export default function Baydin() {
         )}
 
       </div>
+
+      {/* Easter Egg */}
+      <HiMomEasterEgg />
 
       {/* Footer */}
       <footer className="mt-16 text-center text-sm text-gray-500 dark:text-gray-400 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
